@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.project.buspad_25"
+    namespace = "com.project.buspad_26"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.project.buspad_25"
+        applicationId = "com.project.buspad_26"
         minSdk = 23
         // noinspection OldTargetApi
         targetSdk = 34
